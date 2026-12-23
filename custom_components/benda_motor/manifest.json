@@ -1,0 +1,12 @@
+{
+  "domain": "benda_motor",
+  "name": "奔达摩托",
+  "codeowners": [],
+  "config_flow": true,
+  "dependencies": [],
+  "documentation": "https://github.com/Wll2028/ha-benda-motor",
+  "issue_tracker": "https://github.com/Wll2028/ha-benda-motor/issues",
+  "iot_class": "cloud_polling",
+  "requirements": [],
+  "version": "0.1.0"
+}
